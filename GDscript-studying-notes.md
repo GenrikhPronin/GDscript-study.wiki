@@ -13,4 +13,20 @@ turn_right(degrees) - turn clockwise
 turn_left(degrees) - turn counter clockwise
 ![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/72d7986b-4ea0-49cd-b9fc-6e9060ae665e)
 
-In functions we have an instructions. Every line is an instruction. So we can create a lot of functions
+In functions we have an instructions. Every line is an instruction. So we can create a lot of functions. 
+AND FUNCTIONS INSIDE FUNCTIONS!
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/c62c07b5-2ac4-4a26-8983-aa5f292a75fe)
+
+
+How to write functions
+func functionname():
+    All instructions with TAB
+
+We can input parameter into func, which can reuse then
+func name(parameter_name):
+Also we can create multiple parameters(use space for readibility)
+func name(parameter_1, parameter_2, ...):
+
+
+
+
