@@ -27,6 +27,11 @@ func name(parameter_name):
 Also we can create multiple parameters(use space for readibility)
 func name(parameter_1, parameter_2, ...):
 
+Using 2 parameters looks like this
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/151e9826-3af5-452a-a2b8-ff25daee5910)
+
+To access x and y we use dot (".") like position.x = 250 or position.y = 200 and we use "=" to assign numbers or the right to the variables on the left
+
 
 
 
