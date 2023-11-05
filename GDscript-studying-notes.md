@@ -32,6 +32,40 @@ Using 2 parameters looks like this
 
 To access x and y we use dot (".") like position.x = 250 or position.y = 200 and we use "=" to assign numbers or the right to the variables on the left
 
+We need to define a variable. by writing for example:  var health = 100  (health and Health are different)
 
+How to show anything(function):
+print 
 
+print means to send information to display
 
+Shortning the script
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/33ba3751-20f3-40cc-9be8-d796158f6c65)
+
+we can add or minus the variables
+
+Function to process something
+_process
+
+delta represents the time difference. its the time passed since previous frame
+delta makes consistent experience for everyone
+
+multiplying by delta makes time dependent instead of frame dependent
+
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/658a481d-6191-438b-991e-23bab3cfebdc)
+
+IF WE DEFINE VARIABLES OUTSIDE OF THE FUNCTIONS - we can later use them inside all functions
+
+EXAMPLE of variables set
+
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/032d6fc6-534f-4a8b-b9f7-66b8e9673c9d)
+
+CONDITIONS!!!
+
+we set rules using "if"
+
+for eample. if we heal, and hp goes over 100, we use
+ if health >100
+ health = 100
+
+so we reset health to 100
