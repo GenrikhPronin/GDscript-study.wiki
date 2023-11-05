@@ -62,10 +62,29 @@ EXAMPLE of variables set
 
 CONDITIONS!!!
 
-we set rules using "if"
+we set rules using "**if**"
 
 for eample. if we heal, and hp goes over 100, we use
  if health >100
  health = 100
 
 so we reset health to 100
+
+**pass** is a filler code to not get an error
+
+**!** means NOT equal
+
+After if we can add **else** to run any condition that isnt met
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/8db4fdec-3b8d-4f88-b06d-88afa31caf6f)
+
+**if** should be put before the initial damage. like this
+![image](https://github.com/GenrikhPronin/GDscript-study/assets/118107904/90ee6e00-8cd9-49d2-bbbb-62d554175062)
+
+
+VECTORS
+
+Vector2 is main vector in godot and have two arguments x and y
+
+
+
+
